@@ -21,9 +21,9 @@ Readthedocs també accepta Markdown
 **Més simple: Començar per aquí:**
 http://www.mkdocs.org/
 
-##Comparació llenguatges de marcatge
+## Comparació llenguatges de marcatge
 
-##Generar documentació des del codi font
+## Generar documentació des del codi font
 
 http://blog.liveedu.tv/code-documentation-tools/
 https://www.phpdoc.org/
@@ -31,7 +31,7 @@ http://www.stack.nl/~dimitri/doxygen/
 http://phpdox.de/
 
 
-##Mkdocs
+## Mkdocs
 Mkdocs és un generador de pàgines estàtiques enfocades a la construcció de la documentació d'un projecte. És una forma ràpida, fàcil i al mateix temps atractiva de generar la documentació.
 
 MkDocs is a static site generator that builds modern webpages based on your Markdown documents and configures with a simple YAML file.
@@ -166,17 +166,6 @@ Ara si que l'ha pujat i el github ho ha detectat i l'ha publicat al github pages
 
 
 documentation from code
-
-4/12/2017 Eduardo Nuñez em respon:
-
-> Hola Robert,
-
-> Està prevista una modificació RLT que donarà extensió a  la teva vinculació amb la UPC. Es més aquesta et reconeixerà com a TIC n.1 . És una bona notícia.
-Per tant, jo esperaria a la resolució del conclicte col·lectiu. Pensa que si inicies un procediment de demanda individual, la seva tramitació quedarà, igualment, aturat fins que el conflicte col·lectiu es resolgui.
-
-
-
-
 
 ##Fonts:
 [Cómo crear documentación con Sphinx y Read the Docs](https://github.com/AeroPython/PyFME/wiki/C%C3%B3mo-crear-documentaci%C3%B3n-con-Sphinx-y-Read-the-Docs)
